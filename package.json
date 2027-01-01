@@ -54,7 +54,7 @@
     "c8": "^12.0.0",
     "concurrently": "^10.1.0",
     "fastify-tsconfig": "^3.0.0",
-    "nodemon": "^3.1.14",
+    "nodemon": "^3.1.15",
     "prettier": "^3.10.3",
     "prisma": "^8.0.1",
     "sinon": "^22.1.0",
